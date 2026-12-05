@@ -37,7 +37,7 @@ Also worth doing:
 | What | Where |
 |---|---|
 | Adjust prices, durations, connections | `PLANS` object in the `<script>` block, **and** the matching pricing cards in the HTML |
-| Change the phone number | search for `16728962871` (links) and `+1 672 896 2871` (visible text) — also rebuild `assets/og-image.webp`, the number is drawn into it |
+| Change the phone number | search for `447412820613` (links) and `+44 7412 820613` (visible text) — also rebuild `assets/og-image.webp`, the number is drawn into it |
 | Change the logo | the `#i-logomark` symbol in `index.html`, the same three paths inline in each blog page, and the three files in `assets/` |
 | Add legal pages | Portugal/EU consumer rules generally require imprint, privacy policy, terms and a right-of-withdrawal notice for online sales — ask if you want me to build them |
 
@@ -131,13 +131,13 @@ All prices are placeholders, deliberately easy to swap.
 
 ## 6b. WhatsApp
 
-Every contact call-to-action points at `https://wa.me/16728962871` with a pre-filled message:
+Every contact call-to-action points at `https://wa.me/447412820613` with a pre-filled message:
 the header pill, the mobile menu, the sidebar of the SEO block, the contact section, the blog
 header and the blog CTA band. A floating chat widget sits bottom-right on every page — bubble
 with a pulse, panel with avatar, greeting and "Start chat". It opens itself once per session
 after 12 seconds (`sessionStorage`), never again unprompted. Closes on X, Escape or a click
 outside. While the mobile menu is open the floating bubble hides itself so it cannot cover the
-menu's buttons. To change the number, search for `16728962871` in `index.html` — it also appears
+menu's buttons. To change the number, search for `447412820613` in `index.html` — it also appears
 as the `WA_PHONE` constant in the script — and in `build_blog.py`.
 
 ## 7. SEO
@@ -221,8 +221,8 @@ faster first paint. Without it the page falls back to the system font stack and 
   four blog pages, and `assets/logo-512.webp`, `assets/apple-touch-icon.webp` and
   `assets/og-image.webp` were regenerated to match
 - The social sharing image (`og-image.webp`) also carried the old phone number — rebuilt with the
-  new logo and **WhatsApp +1 672 896 2871**
-- Phone number changed throughout to **+1 672 896 2871** (`wa.me/16728962871`)
+  new logo and **WhatsApp +44 7412 820613**
+- Phone number changed throughout to **+44 7412 820613** (`wa.me/447412820613`)
 - All `tel:` / click-to-call links removed — WhatsApp is now the only contact channel
 - Pre-filled WhatsApp messages rewritten so they no longer contain the words "IPTV Playlist":
   plan buttons send *"Hello, I'm interested in the Gold plan (15 months +3 free) with 2
