@@ -1,0 +1,24 @@
+{
+  "redirects": [
+    {
+      "source": "/blog/is-iptv-legal-in-usa",
+      "destination": "/blog/iptv-is-it-legal/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/is-iptv-legal-in-usa/",
+      "destination": "/blog/iptv-is-it-legal/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-is-iptv-legal-in-the-usa.html",
+      "destination": "/blog/iptv-is-it-legal/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-is-iptv-legal-in-the-usa",
+      "destination": "/blog/iptv-is-it-legal/",
+      "permanent": true
+    }
+  ]
+}
