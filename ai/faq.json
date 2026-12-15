@@ -1,0 +1,33 @@
+{
+  "url": "https://iptv-playlist.site/",
+  "faq": [
+    {
+      "question": "What is an IPTV playlist?",
+      "answer": "An IPTV playlist is a file or link that tells a compatible player app where to find the streams you are entitled to watch. The most common format is M3U. Instead of a satellite dish or cable box, everything is delivered over your existing internet connection."
+    },
+    {
+      "question": "Which devices are supported?",
+      "answer": "Any device that can run a compatible IPTV player app: Smart TVs, Android TV, Fire TV, smartphones and tablets on Android and iOS, Windows, macOS and Linux computers, and dedicated TV boxes."
+    },
+    {
+      "question": "How do I set up my IPTV playlist?",
+      "answer": "Install a compatible player app on your device, open it, and enter the playlist details we send you. The app loads the list and you are ready to watch. A short illustrated setup guide is included with your access details."
+    },
+    {
+      "question": "Can I use my playlist on a Smart TV?",
+      "answer": "Yes. Most Smart TVs have a compatible player app in their store. If yours does not, a Fire TV Stick, Android TV box or similar device plugged into the HDMI port works just as well."
+    },
+    {
+      "question": "Can I use it on multiple devices?",
+      "answer": "Each plan includes a set number of simultaneous connections. One connection means one device streaming at a time; you can install the playlist on several devices and use them in turn, or add connections for watching at the same time."
+    },
+    {
+      "question": "How quickly will I receive my access?",
+      "answer": "Orders are processed manually, usually within a short time after your order is confirmed. You will receive your playlist details and the setup guide on WhatsApp or by email."
+    },
+    {
+      "question": "How can I contact support?",
+      "answer": "Message us on WhatsApp at +44 7412 820613, or use the contact button on this page. Tell us which device you use and what you are seeing on screen so we can help faster."
+    }
+  ]
+}
