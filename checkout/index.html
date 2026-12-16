@@ -771,7 +771,7 @@ img,svg{max-width:100%}
     <div class="p5card"><div class="p5in"><div class="packs" id="packs" role="radiogroup" aria-label="Your plan"></div>
     <div class="pn"><h1 id="pname">Premium</h1></div>
     <div class="du" id="pdur"></div>
-    <div class="cn"><div><b>Simultaneous connections</b><small>Each extra device: +50%</small></div><button type="button" id="mi" aria-label="−">−</button><em id="cnt">1</em><button type="button" id="pl" aria-label="+">+</button></div>
+    <div class="cn"><div><b>Simultaneous connections</b><small>Each extra device: −10%</small></div><button type="button" id="mi" aria-label="−">−</button><em id="cnt">1</em><button type="button" id="pl" aria-label="+">+</button></div>
     <div class="p5r" id="p5r" style="display:none"><s id="p5o"></s><em id="p5d"></em></div><div class="pr"><span class="c">$</span><span class="a" id="pa">99</span><span class="d" id="pd">.99</span></div>
     <div class="pm">≈ <b id="pmo"></b> per month · one-time payment, no contract</div><div class="p5c"><small id="p5l"></small><div id="p5b"></div></div></div></div>
     <ul class="ft" id="feats"></ul>
@@ -831,7 +831,7 @@ img,svg{max-width:100%}
   [].forEach.call($('packs').querySelectorAll('button'),function(b){b.onclick=function(){pack=b.dataset.k;render()}});
   $('mi').onclick=function(){if(n>1){n--;render()}};
   $('pl').onclick=function(){if(n<MAX){n++;render()}};
-  function total(){var p=C.plans[pack].p;return n<=1?p:Math.round(p*(1+(n-1)*0.5))-0.01}
+  function total(){var p=C.plans[pack].p;return n<=1?p:Math.round(p*(1+(n-1)*0.9))-0.01}
   function cw(k){return k+' '+(k>1?C.connN:C.conn1)}
   function render(){
     var P=C.plans[pack],t=total(),s=t.toFixed(2).split('.');

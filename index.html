@@ -881,7 +881,7 @@ ul{margin:0;padding:0;list-style:none}
         <div>
           <h3>Extra screens, clear price</h3>
           <p>A second screen in the house is simple to add. Each additional
-            device is <b>+50% of the plan price</b>, up to five &mdash; the price updates before you order.</p>
+            device costs <b>90% of the plan price (−10%)</b>, up to five &mdash; the price updates before you order.</p>
         </div>
       </article>
 
@@ -968,7 +968,7 @@ ul{margin:0;padding:0;list-style:none}
           <span class="qty__val" aria-live="polite"><b data-qty>1</b><span data-qtylabel>device</span></span>
           <button class="qty__btn" type="button" data-step="1" aria-label="Add a device">+</button>
         </div>
-        <p class="qty__hint">Each additional device is <b>+50%</b> of the plan price.</p>
+        <p class="qty__hint">Each additional device: <b>−10%</b> (90% of the plan price).</p>
 
         <ul>
           <li><svg><use href="#i-check"></use></svg> 25,000+ TV channels</li>
@@ -997,7 +997,7 @@ ul{margin:0;padding:0;list-style:none}
           <span class="qty__val" aria-live="polite"><b data-qty>1</b><span data-qtylabel>device</span></span>
           <button class="qty__btn" type="button" data-step="1" aria-label="Add a device">+</button>
         </div>
-        <p class="qty__hint">Each additional device is <b>+50%</b> of the plan price.</p>
+        <p class="qty__hint">Each additional device: <b>−10%</b> (90% of the plan price).</p>
 
         <ul>
           <li><svg><use href="#i-check"></use></svg> 25,000+ TV channels</li>
@@ -1026,7 +1026,7 @@ ul{margin:0;padding:0;list-style:none}
           <span class="qty__val" aria-live="polite"><b data-qty>1</b><span data-qtylabel>device</span></span>
           <button class="qty__btn" type="button" data-step="1" aria-label="Add a device">+</button>
         </div>
-        <p class="qty__hint">Each additional device is <b>+50%</b> of the plan price.</p>
+        <p class="qty__hint">Each additional device: <b>−10%</b> (90% of the plan price).</p>
 
         <ul>
           <li><svg><use href="#i-check"></use></svg> 25,000+ TV channels</li>
@@ -1056,7 +1056,7 @@ ul{margin:0;padding:0;list-style:none}
           <span class="qty__val" aria-live="polite"><b data-qty>1</b><span data-qtylabel>device</span></span>
           <button class="qty__btn" type="button" data-step="1" aria-label="Add a device">+</button>
         </div>
-        <p class="qty__hint">Each additional device is <b>+50%</b> of the plan price.</p>
+        <p class="qty__hint">Each additional device: <b>−10%</b> (90% of the plan price).</p>
 
         <ul>
           <li><svg><use href="#i-check"></use></svg> 25,000+ TV channels</li>
@@ -1302,7 +1302,7 @@ ul{margin:0;padding:0;list-style:none}
   };
   var MAXQ  = 5;
   var eur = function(n){ return '$' + n.toFixed(2); };
-  var totalFor = function(base, qty){ return qty <= 1 ? base : Math.round(base * (1 + 0.5 * (qty - 1))) - 0.01; };   /* each extra device +50%, rounded to .99 */
+  var totalFor = function(base, qty){ return qty <= 1 ? base : Math.round(base * (1 + 0.9 * (qty - 1))) - 0.01; };   /* each extra device 90% of the plan price (-10%), rounded to .99 */
   var termLabel = function(p){ return p.months + (p.months > 1 ? ' months' : ' month'); };
   var connLabel = function(q){ return q + (q === 1 ? ' device' : ' devices'); };
 

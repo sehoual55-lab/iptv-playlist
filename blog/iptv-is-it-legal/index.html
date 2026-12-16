@@ -1076,7 +1076,7 @@ fix();document.addEventListener("DOMContentLoaded",fix);addEventListener("load",
   };
   var MAXQ  = 5;
   var eur = function(n){ return '$' + n.toFixed(2); };
-  var totalFor = function(base, qty){ return qty <= 1 ? base : Math.round(base * (1 + 0.5 * (qty - 1))) - 0.01; };   /* each extra device +50%, rounded to .99 */
+  var totalFor = function(base, qty){ return qty <= 1 ? base : Math.round(base * (1 + 0.9 * (qty - 1))) - 0.01; };   /* each extra device 90% of the plan price (-10%), rounded to .99 */
   var termLabel = function(p){ return p.months + (p.months > 1 ? ' months' : ' month'); };
   var connLabel = function(q){ return q + (q === 1 ? ' device' : ' devices'); };
 
