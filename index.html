@@ -654,7 +654,7 @@ ul{margin:0;padding:0;list-style:none}
 }
 
 </style>
-<!-- WA-ORDER --><script src="/wa-order.js?v=9"></script><!--sp-geo-->
+<!-- WA-ORDER --><script src="/wa-order.js?v=11"></script><!--sp-geo-->
 <link rel="alternate" type="application/rss+xml" title="IPTV Playlist" href="https://iptv-playlist.site/feed.xml">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://iptv-playlist.site/#webpage", "url": "https://iptv-playlist.site/", "name": "IPTV Playlist", "inLanguage": "en", "dateModified": "2026-12-15", "isPartOf": {"@id": "https://iptv-playlist.site/#website"}, "author": {"@type": "Organization", "name": "IPTV Playlist", "url": "https://wa.me/447412820613?text=Hello%2C%20I%20have%20a%20question%20about%20your%20plans."}}]}</script>
 <!--/sp-geo-->
@@ -879,9 +879,9 @@ ul{margin:0;padding:0;list-style:none}
       <article class="why__c">
         <span class="why__ic"><svg><use href="#i-users"></use></svg></span>
         <div>
-          <h3>Extra connections cost less</h3>
-          <p>The second screen in the house should not cost the same as the first. Every additional
-            connection is <b>15% cheaper</b>, up to five &mdash; the price updates before you order.</p>
+          <h3>Extra screens, clear price</h3>
+          <p>A second screen in the house is simple to add. Each additional
+            device is <b>+50% of the plan price</b>, up to five &mdash; the price updates before you order.</p>
         </div>
       </article>
 
@@ -956,18 +956,19 @@ ul{margin:0;padding:0;list-style:none}
     </div>
 
     <div class="plans">
-      <article class="plan" data-card="bronze">
-        <span class="plan__name">Bronze</span>
-        <span class="plan__sub">12 months &bull; try it out</span>
-        <div class="plan__price"><b data-price>&euro;39.99</b><span>/ 12 months</span></div>
-        <p class="plan__per">One-time payment &bull; no auto-renewal</p>
+      <article class="plan" data-card="monthly">
+        <span class="plan__name">Monthly</span>
+        <span class="plan__sub">1 Month</span>
+        <span class="plan__bonus">TRY IT</span>
+        <div class="plan__price"><b data-price>$14.99</b><span>/ 1 month</span></div>
+        <p class="plan__per" data-per>1 device &middot; &asymp; $14.99/mo</p>
 
         <div class="qty">
-          <button class="qty__btn" type="button" data-step="-1" aria-label="Fewer connections" disabled>&minus;</button>
-          <span class="qty__val" aria-live="polite"><b data-qty>1</b><span data-qtylabel>connection</span></span>
-          <button class="qty__btn" type="button" data-step="1" aria-label="More connections">+</button>
+          <button class="qty__btn" type="button" data-step="-1" aria-label="Remove a device" disabled>&minus;</button>
+          <span class="qty__val" aria-live="polite"><b data-qty>1</b><span data-qtylabel>device</span></span>
+          <button class="qty__btn" type="button" data-step="1" aria-label="Add a device">+</button>
         </div>
-        <p class="qty__hint">First connection at full price &middot; every extra one <b>15% cheaper</b></p>
+        <p class="qty__hint">Each additional device is <b>+50%</b> of the plan price.</p>
 
         <ul>
           <li><svg><use href="#i-check"></use></svg> 25,000+ TV channels</li>
@@ -981,23 +982,81 @@ ul{margin:0;padding:0;list-style:none}
           <li><svg><use href="#i-check"></use></svg> 24/7 technical support</li>
           <li><svg><use href="#i-check"></use></svg> Instant activation</li>
         </ul>
-        <a class="btn btn-ghost btn-block" data-waplan="bronze" href="https://wa.me/447412820613?text=Hello%2C%20I%27m%20interested%20in%20the%20Bronze%20plan%20%2812%20months%29%20with%201%20connection%20%E2%80%94%20total%2039.99%20EUR.%20Please%20send%20me%20the%20details." target="_blank" rel="noopener"><svg><use href="#i-wa"></use></svg> Choose Plan</a>
+        <a class="btn btn-ghost btn-block" data-buy="Monthly" href="/checkout/?plan=Monthly&amp;n=1">Order Now</a>
       </article>
 
-      <article class="plan plan--best" data-card="gold">
+      <article class="plan" data-card="basic">
+        <span class="plan__name">Basic</span>
+        <span class="plan__sub">3 Months</span>
+        <span class="plan__bonus">SAVE 11%</span>
+        <div class="plan__price"><b data-price>$39.99</b><span>/ 3 months</span></div>
+        <p class="plan__per" data-per>1 device &middot; &asymp; $13.33/mo</p>
+
+        <div class="qty">
+          <button class="qty__btn" type="button" data-step="-1" aria-label="Remove a device" disabled>&minus;</button>
+          <span class="qty__val" aria-live="polite"><b data-qty>1</b><span data-qtylabel>device</span></span>
+          <button class="qty__btn" type="button" data-step="1" aria-label="Add a device">+</button>
+        </div>
+        <p class="qty__hint">Each additional device is <b>+50%</b> of the plan price.</p>
+
+        <ul>
+          <li><svg><use href="#i-check"></use></svg> 25,000+ TV channels</li>
+          <li><svg><use href="#i-check"></use></svg> 100,000+ movies &amp; series</li>
+          <li><svg><use href="#i-check"></use></svg> 4K / FHD / HD quality</li>
+          <li><svg><use href="#i-check"></use></svg> International &amp; local channels</li>
+          <li><svg><use href="#i-check"></use></svg> Works on all compatible devices</li>
+          <li><svg><use href="#i-check"></use></svg> TV guide (EPG)</li>
+          <li><svg><use href="#i-check"></use></svg> Large VOD library</li>
+          <li><svg><use href="#i-check"></use></svg> Stable servers &amp; high availability</li>
+          <li><svg><use href="#i-check"></use></svg> 24/7 technical support</li>
+          <li><svg><use href="#i-check"></use></svg> Instant activation</li>
+        </ul>
+        <a class="btn btn-ghost btn-block" data-buy="Basic" href="/checkout/?plan=Basic&amp;n=1">Order Now</a>
+      </article>
+
+      <article class="plan" data-card="standard">
+        <span class="plan__name">Standard</span>
+        <span class="plan__sub">6 Months</span>
+        <span class="plan__bonus">SAVE 22%</span>
+        <div class="plan__price"><b data-price>$69.99</b><span>/ 6 months</span></div>
+        <p class="plan__per" data-per>1 device &middot; &asymp; $11.66/mo</p>
+
+        <div class="qty">
+          <button class="qty__btn" type="button" data-step="-1" aria-label="Remove a device" disabled>&minus;</button>
+          <span class="qty__val" aria-live="polite"><b data-qty>1</b><span data-qtylabel>device</span></span>
+          <button class="qty__btn" type="button" data-step="1" aria-label="Add a device">+</button>
+        </div>
+        <p class="qty__hint">Each additional device is <b>+50%</b> of the plan price.</p>
+
+        <ul>
+          <li><svg><use href="#i-check"></use></svg> 25,000+ TV channels</li>
+          <li><svg><use href="#i-check"></use></svg> 100,000+ movies &amp; series</li>
+          <li><svg><use href="#i-check"></use></svg> 4K / FHD / HD quality</li>
+          <li><svg><use href="#i-check"></use></svg> International &amp; local channels</li>
+          <li><svg><use href="#i-check"></use></svg> Works on all compatible devices</li>
+          <li><svg><use href="#i-check"></use></svg> TV guide (EPG)</li>
+          <li><svg><use href="#i-check"></use></svg> Large VOD library</li>
+          <li><svg><use href="#i-check"></use></svg> Stable servers &amp; high availability</li>
+          <li><svg><use href="#i-check"></use></svg> 24/7 technical support</li>
+          <li><svg><use href="#i-check"></use></svg> Instant activation</li>
+        </ul>
+        <a class="btn btn-ghost btn-block" data-buy="Standard" href="/checkout/?plan=Standard&amp;n=1">Order Now</a>
+      </article>
+
+      <article class="plan plan--best" data-card="premium">
         <span class="plan__badge">MOST POPULAR</span>
-        <span class="plan__name">Gold</span>
-        <span class="plan__sub">15 months &bull; our recommendation</span>
-        <span class="plan__bonus">+3 months free</span>
-        <div class="plan__price"><b data-price>&euro;49.99</b><span>/ 15 months</span></div>
-        <p class="plan__per">Best balance of length and price</p>
+        <span class="plan__name">Premium</span>
+        <span class="plan__sub">12 Months</span>
+        <span class="plan__bonus">SAVE 44%</span>
+        <div class="plan__price"><b data-price>$99.99</b><span>/ 12 months</span></div>
+        <p class="plan__per" data-per>1 device &middot; &asymp; $8.33/mo</p>
 
         <div class="qty">
-          <button class="qty__btn" type="button" data-step="-1" aria-label="Fewer connections" disabled>&minus;</button>
-          <span class="qty__val" aria-live="polite"><b data-qty>1</b><span data-qtylabel>connection</span></span>
-          <button class="qty__btn" type="button" data-step="1" aria-label="More connections">+</button>
+          <button class="qty__btn" type="button" data-step="-1" aria-label="Remove a device" disabled>&minus;</button>
+          <span class="qty__val" aria-live="polite"><b data-qty>1</b><span data-qtylabel>device</span></span>
+          <button class="qty__btn" type="button" data-step="1" aria-label="Add a device">+</button>
         </div>
-        <p class="qty__hint">First connection at full price &middot; every extra one <b>15% cheaper</b></p>
+        <p class="qty__hint">Each additional device is <b>+50%</b> of the plan price.</p>
 
         <ul>
           <li><svg><use href="#i-check"></use></svg> 25,000+ TV channels</li>
@@ -1011,67 +1070,7 @@ ul{margin:0;padding:0;list-style:none}
           <li><svg><use href="#i-check"></use></svg> 24/7 technical support</li>
           <li><svg><use href="#i-check"></use></svg> Instant activation</li>
         </ul>
-        <a class="btn btn-ghost btn-block" data-waplan="gold" href="https://wa.me/447412820613?text=Hello%2C%20I%27m%20interested%20in%20the%20Gold%20plan%20%2815%20months%20%2B3%20free%29%20with%201%20connection%20%E2%80%94%20total%2049.99%20EUR.%20Please%20send%20me%20the%20details." target="_blank" rel="noopener"><svg><use href="#i-wa"></use></svg> Choose Plan</a>
-      </article>
-
-      <article class="plan" data-card="platinum">
-        <span class="plan__badge plan__badge--soft">PREMIUM</span>
-        <span class="plan__name">Platinum</span>
-        <span class="plan__sub">15 months &bull; for busy households</span>
-        <span class="plan__bonus">+3 months free</span>
-        <div class="plan__price"><b data-price>&euro;59.99</b><span>/ 15 months</span></div>
-        <p class="plan__per">More headroom for demanding use</p>
-
-        <div class="qty">
-          <button class="qty__btn" type="button" data-step="-1" aria-label="Fewer connections" disabled>&minus;</button>
-          <span class="qty__val" aria-live="polite"><b data-qty>1</b><span data-qtylabel>connection</span></span>
-          <button class="qty__btn" type="button" data-step="1" aria-label="More connections">+</button>
-        </div>
-        <p class="qty__hint">First connection at full price &middot; every extra one <b>15% cheaper</b></p>
-
-        <ul>
-          <li><svg><use href="#i-check"></use></svg> 25,000+ TV channels</li>
-          <li><svg><use href="#i-check"></use></svg> 100,000+ movies &amp; series</li>
-          <li><svg><use href="#i-check"></use></svg> 4K / FHD / HD quality</li>
-          <li><svg><use href="#i-check"></use></svg> International &amp; local channels</li>
-          <li><svg><use href="#i-check"></use></svg> Works on all compatible devices</li>
-          <li><svg><use href="#i-check"></use></svg> TV guide (EPG)</li>
-          <li><svg><use href="#i-check"></use></svg> Large VOD library</li>
-          <li><svg><use href="#i-check"></use></svg> Stable servers &amp; high availability</li>
-          <li><svg><use href="#i-check"></use></svg> 24/7 technical support</li>
-          <li><svg><use href="#i-check"></use></svg> Instant activation</li>
-        </ul>
-        <a class="btn btn-ghost btn-block" data-waplan="platinum" href="https://wa.me/447412820613?text=Hello%2C%20I%27m%20interested%20in%20the%20Platinum%20plan%20%2815%20months%20%2B3%20free%29%20with%201%20connection%20%E2%80%94%20total%2059.99%20EUR.%20Please%20send%20me%20the%20details." target="_blank" rel="noopener"><svg><use href="#i-wa"></use></svg> Choose Plan</a>
-      </article>
-
-      <article class="plan" data-card="exclusive">
-        <span class="plan__badge plan__badge--soft">BEST VALUE</span>
-        <span class="plan__name">Exclusive</span>
-        <span class="plan__sub">24 months &bull; lowest monthly cost</span>
-        <span class="plan__bonus">+3 months free</span>
-        <div class="plan__price"><b data-price>&euro;84.99</b><span>/ 24 months</span></div>
-        <p class="plan__per">Longest term &bull; widest selection</p>
-
-        <div class="qty">
-          <button class="qty__btn" type="button" data-step="-1" aria-label="Fewer connections" disabled>&minus;</button>
-          <span class="qty__val" aria-live="polite"><b data-qty>1</b><span data-qtylabel>connection</span></span>
-          <button class="qty__btn" type="button" data-step="1" aria-label="More connections">+</button>
-        </div>
-        <p class="qty__hint">First connection at full price &middot; every extra one <b>15% cheaper</b></p>
-
-        <ul>
-          <li><svg><use href="#i-check"></use></svg> 130,000+ TV channels</li>
-          <li><svg><use href="#i-check"></use></svg> 140,000+ movies &amp; series</li>
-          <li><svg><use href="#i-check"></use></svg> 4K / FHD / HD quality</li>
-          <li><svg><use href="#i-check"></use></svg> All international channels</li>
-          <li><svg><use href="#i-check"></use></svg> Works on all compatible devices</li>
-          <li><svg><use href="#i-check"></use></svg> TV guide (EPG)</li>
-          <li><svg><use href="#i-check"></use></svg> Large VOD library</li>
-          <li><svg><use href="#i-check"></use></svg> Stable servers &amp; high availability</li>
-          <li><svg><use href="#i-check"></use></svg> 24/7 technical support</li>
-          <li><svg><use href="#i-check"></use></svg> Instant activation</li>
-        </ul>
-        <a class="btn btn-ghost btn-block" data-waplan="exclusive" href="https://wa.me/447412820613?text=Hello%2C%20I%27m%20interested%20in%20the%20Exclusive%20plan%20%2824%20months%20%2B3%20free%29%20with%201%20connection%20%E2%80%94%20total%2084.99%20EUR.%20Please%20send%20me%20the%20details." target="_blank" rel="noopener"><svg><use href="#i-wa"></use></svg> Choose Plan</a>
+        <a class="btn btn-primary btn-block" data-buy="Premium" href="/checkout/?plan=Premium&amp;n=1">Order Now</a>
       </article>
     </div>
 
@@ -1136,7 +1135,7 @@ ul{margin:0;padding:0;list-style:none}
         <h3>At a glance</h3>
         <dl>
           <div><dt>Plans</dt><dd>4 terms</dd></div>
-          <div><dt>From</dt><dd class="red">&euro;39.99</dd></div>
+          <div><dt>From</dt><dd class="red">$14.99</dd></div>
           <div><dt>Connections</dt><dd>1&ndash;5</dd></div>
           <div><dt>Activation</dt><dd>Fast</dd></div>
           <div><dt>Devices</dt><dd>TV, mobile, PC</dd></div>
@@ -1234,10 +1233,10 @@ ul{margin:0;padding:0;list-style:none}
       <div>
         <h4>Plans</h4>
         <ul>
-          <li><a href="#pricing">1 Month &ndash; €12.99</a></li>
-          <li><a href="#pricing">3 Months &ndash; €29.99</a></li>
-          <li><a href="#pricing">6 Months &ndash; €49.99</a></li>
-          <li><a href="#pricing">12 Months &ndash; €79.99</a></li>
+          <li><a href="#pricing">1 Month &ndash; $14.99</a></li>
+          <li><a href="#pricing">3 Months &ndash; $39.99</a></li>
+          <li><a href="#pricing">6 Months &ndash; $69.99</a></li>
+          <li><a href="#pricing">12 Months &ndash; $99.99</a></li>
         </ul>
       </div>
     </div>
@@ -1293,21 +1292,21 @@ ul{margin:0;padding:0;list-style:none}
   var $  = function(s,c){ return (c||document).querySelector(s); };
   var $$ = function(s,c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
 
-  /* ---------- Plan catalogue: edit prices here ---------- */
-  var PLANS = {
-    bronze:    {name:'Bronze',    months:12, bonus:0, price:39.99},
-    gold:      {name:'Gold',      months:15, bonus:3, price:49.99},
-    platinum:  {name:'Platinum',  months:15, bonus:3, price:59.99},
-    exclusive: {name:'Exclusive', months:24, bonus:3, price:84.99}
-  };
-  var EXTRA = 0.85;   /* every extra connection is 15% cheaper */
-  var MAXQ  = 5;
-  var eur = function(n){ return '€' + n.toFixed(2); };
-  var totalFor = function(base, qty){ return Math.round(base * (1 + EXTRA * (qty - 1)) * 100) / 100; };
-  var termLabel = function(p){ return p.months + ' months' + (p.bonus ? ' +' + p.bonus + ' free' : ''); };
-  var connLabel = function(q){ return q + (q === 1 ? ' connection' : ' connections'); };
+  /* ---------- Plan catalogue: edit prices here (2026-12-16: same packs as streamly4k.com) ---------- */
 
-  /* ---------- Header state ---------- */
+  var PLANS = {
+    monthly:  {name:'Monthly',  months:1,  price:14.99},
+    basic:    {name:'Basic',    months:3,  price:39.99},
+    standard: {name:'Standard', months:6,  price:69.99},
+    premium:  {name:'Premium',  months:12, price:99.99}
+  };
+  var MAXQ  = 5;
+  var eur = function(n){ return '$' + n.toFixed(2); };
+  var totalFor = function(base, qty){ return qty <= 1 ? base : Math.round(base * (1 + 0.5 * (qty - 1))) - 0.01; };   /* each extra device +50%, rounded to .99 */
+  var termLabel = function(p){ return p.months + (p.months > 1 ? ' months' : ' month'); };
+  var connLabel = function(q){ return q + (q === 1 ? ' device' : ' devices'); };
+
+/* ---------- Header state ---------- */
   var hdr = $('#hdr');
   var onScroll = function(){ hdr.classList.toggle('is-stuck', window.scrollY > 12); };
   onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
@@ -1401,12 +1400,13 @@ ul{margin:0;padding:0;list-style:none}
     var paint = function(){
       out.textContent  = eur(totalFor(base, qty));
       qOut.textContent = qty;
-      qLab.textContent = qty === 1 ? 'connection' : 'connections';
+      qLab.textContent = qty === 1 ? 'device' : 'devices';
       minus.disabled = qty <= 1;
       plus.disabled  = qty >= MAXQ;
       cardEl.dataset.qty = qty;
-      var waLink = $('[data-waplan]', cardEl);
-      if(waLink) waLink.href = waOrderUrl(cardEl.dataset.card, qty);
+      var P = PLANS[cardEl.dataset.card], tt = totalFor(base, qty);
+      var per = $('[data-per]', cardEl); if(per) per.textContent = qty + (qty > 1 ? ' devices' : ' device') + ' \u00b7 \u2248 $' + (tt / P.months).toFixed(2) + '/mo';
+      var buy = $('[data-buy]', cardEl); if(buy) buy.href = '/checkout/?plan=' + P.name + '&n=' + qty;
     };
     minus.addEventListener('click', function(){ if(qty > 1){ qty--; paint(); } });
     plus.addEventListener('click',  function(){ if(qty < MAXQ){ qty++; paint(); } });

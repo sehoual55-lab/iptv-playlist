@@ -613,7 +613,7 @@ ul{margin:0;padding:0;list-style:none}
 }
 
 </style>
-<!-- WA-ORDER --><script src="/wa-order.js?v=9"></script>
+<!-- WA-ORDER --><script src="/wa-order.js?v=11"></script>
 
 
 
@@ -1036,10 +1036,10 @@ fix();document.addEventListener("DOMContentLoaded",fix);addEventListener("load",
       <div>
         <h4>Plans</h4>
         <ul>
-          <li><a href="/#pricing">1 Month &ndash; €12.99</a></li>
-          <li><a href="/#pricing">3 Months &ndash; €29.99</a></li>
-          <li><a href="/#pricing">6 Months &ndash; €49.99</a></li>
-          <li><a href="/#pricing">12 Months &ndash; €79.99</a></li>
+          <li><a href="/#pricing">1 Month &ndash; $14.99</a></li>
+          <li><a href="/#pricing">3 Months &ndash; $39.99</a></li>
+          <li><a href="/#pricing">6 Months &ndash; $69.99</a></li>
+          <li><a href="/#pricing">12 Months &ndash; $99.99</a></li>
         </ul>
       </div>
     </div>
@@ -1094,21 +1094,21 @@ fix();document.addEventListener("DOMContentLoaded",fix);addEventListener("load",
   var $  = function(s,c){ return (c||document).querySelector(s); };
   var $$ = function(s,c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
 
-  /* ---------- Plan catalogue: edit prices here ---------- */
-  var PLANS = {
-    bronze:    {name:'Bronze',    months:12, bonus:0, price:39.99},
-    gold:      {name:'Gold',      months:15, bonus:3, price:49.99},
-    platinum:  {name:'Platinum',  months:15, bonus:3, price:59.99},
-    exclusive: {name:'Exclusive', months:24, bonus:3, price:84.99}
-  };
-  var EXTRA = 0.85;   /* every extra connection is 15% cheaper */
-  var MAXQ  = 5;
-  var eur = function(n){ return '€' + n.toFixed(2); };
-  var totalFor = function(base, qty){ return Math.round(base * (1 + EXTRA * (qty - 1)) * 100) / 100; };
-  var termLabel = function(p){ return p.months + ' months' + (p.bonus ? ' +' + p.bonus + ' free' : ''); };
-  var connLabel = function(q){ return q + (q === 1 ? ' connection' : ' connections'); };
+  /* ---------- Plan catalogue: edit prices here (2026-12-16: same packs as streamly4k.com) ---------- */
 
-  /* ---------- Header state ---------- */
+  var PLANS = {
+    monthly:  {name:'Monthly',  months:1,  price:14.99},
+    basic:    {name:'Basic',    months:3,  price:39.99},
+    standard: {name:'Standard', months:6,  price:69.99},
+    premium:  {name:'Premium',  months:12, price:99.99}
+  };
+  var MAXQ  = 5;
+  var eur = function(n){ return '$' + n.toFixed(2); };
+  var totalFor = function(base, qty){ return qty <= 1 ? base : Math.round(base * (1 + 0.5 * (qty - 1))) - 0.01; };   /* each extra device +50%, rounded to .99 */
+  var termLabel = function(p){ return p.months + (p.months > 1 ? ' months' : ' month'); };
+  var connLabel = function(q){ return q + (q === 1 ? ' device' : ' devices'); };
+
+/* ---------- Header state ---------- */
   var hdr = $('#hdr');
   var onScroll = function(){ hdr.classList.toggle('is-stuck', window.scrollY > 12); };
   onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
@@ -1202,12 +1202,13 @@ fix();document.addEventListener("DOMContentLoaded",fix);addEventListener("load",
     var paint = function(){
       out.textContent  = eur(totalFor(base, qty));
       qOut.textContent = qty;
-      qLab.textContent = qty === 1 ? 'connection' : 'connections';
+      qLab.textContent = qty === 1 ? 'device' : 'devices';
       minus.disabled = qty <= 1;
       plus.disabled  = qty >= MAXQ;
       cardEl.dataset.qty = qty;
-      var waLink = $('[data-waplan]', cardEl);
-      if(waLink) waLink.href = waOrderUrl(cardEl.dataset.card, qty);
+      var P = PLANS[cardEl.dataset.card], tt = totalFor(base, qty);
+      var per = $('[data-per]', cardEl); if(per) per.textContent = qty + (qty > 1 ? ' devices' : ' device') + ' \u00b7 \u2248 $' + (tt / P.months).toFixed(2) + '/mo';
+      var buy = $('[data-buy]', cardEl); if(buy) buy.href = '/checkout/?plan=' + P.name + '&n=' + qty;
     };
     minus.addEventListener('click', function(){ if(qty > 1){ qty--; paint(); } });
     plus.addEventListener('click',  function(){ if(qty < MAXQ){ qty++; paint(); } });

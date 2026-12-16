@@ -157,9 +157,9 @@
     return null;
   }
   var CK = window.CHECKOUT_URL || "/checkout/";
-  var KEYS = [[/excl/i, "Exclusive"], [/plat/i, "Platinum"], [/gold|\bor\b/i, "Gold"], [/bronz/i, "Bronze"]];
+  var KEYS = [[/prem|excl|gold|12\s*mo/i, "Premium"], [/stand|6\s*mo/i, "Standard"], [/basic|3\s*mo/i, "Basic"], [/month|1\s*mo|try/i, "Monthly"]];   /* 2026-12-16: streamly packs */
   function packKey(s) { s = String(s || ""); for (var i = 0; i < KEYS.length; i++) if (KEYS[i][0].test(s)) return KEYS[i][1]; return ""; }
-  function go2(pack, n) { try { window.__trk && window.__trk("offer", { pl: pack || "Gold", k: n || 1 }); } catch (x) {} location.href = CK + "?pack=" + encodeURIComponent(pack || "Gold") + "&n=" + (n || 1); }
+  function go2(pack, n) { try { window.__trk && window.__trk("offer", { pl: pack || "Premium", k: n || 1 }); } catch (x) {} location.href = CK + "?pack=" + encodeURIComponent(pack || "Premium") + "&n=" + (n || 1); }
 
   window.addEventListener("click", function (e) {
     var t = e.target && e.target.closest ? e.target.closest("a,button,[role=button],input[type=submit]") : null;
@@ -185,7 +185,7 @@
     }
     var n = card ? connections(card, href) : (parseInt(param(href, ["n", "conn", "connections"]), 10) || 1);
     if (n < 1 || n > 10) n = 1;
-    window.__ckLast = { pack: pack || "Gold", n: n };
+    window.__ckLast = { pack: pack || "Premium", n: n };
     e.preventDefault(); e.stopImmediatePropagation();
     if (!window.__waDry) go2(pack, n);
   }, true);
