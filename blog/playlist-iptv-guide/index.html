@@ -1350,7 +1350,7 @@ fix();document.addEventListener("DOMContentLoaded",fix);addEventListener("load",
     try {
       if (!WA.test(url)) return url;
       var u = new URL(url, location.href), lang = visitorLang(), t = u.searchParams.get("text") || "";
-      if (t && msgLang(t) === lang) return url;
+      /* wa-only 2026-12-17 (owner): order messages stay in the site's language */ if (t && (msgLang(t) === lang || /how can I pay|comment je peux payer|wie kann ich bezahlen|c\u00f3mo puedo pagar|como posso pagar|come posso pagare|\u00f6deme yapabilirim/i.test(t))) return url;
       /* 2026-12-16 (user): a message with an order number ("I just ordered #AGI-1208-8371") is never rewritten,
          so the owner can match the WhatsApp message to the order e-mail */
       if (/#[A-Z0-9]{1,8}-\d{3,4}-\d{2,6}\b/i.test(t)) return url;

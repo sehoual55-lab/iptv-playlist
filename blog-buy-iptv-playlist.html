@@ -446,7 +446,7 @@ font-size:13.5px;color:var(--muted);line-height:1.6;box-shadow:var(--shadow-s)}
     try {
       if (!WA.test(url)) return url;
       var u = new URL(url, location.href), lang = visitorLang(), t = u.searchParams.get("text") || "";
-      if (t && msgLang(t) === lang) return url;
+      /* wa-only 2026-12-17 (owner): order messages stay in the site's language */ if (t && (msgLang(t) === lang || /how can I pay|comment je peux payer|wie kann ich bezahlen|c\u00f3mo puedo pagar|como posso pagar|come posso pagare|\u00f6deme yapabilirim/i.test(t))) return url;
       u.searchParams.set("text", translate(t, lang));
       return u.toString();
     } catch (e) { return url; }
