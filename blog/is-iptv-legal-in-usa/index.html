@@ -613,7 +613,7 @@ ul{margin:0;padding:0;list-style:none}
 }
 
 </style>
-<!-- WA-ORDER --><script src="/wa-order.js?v=11"></script>
+<!-- WA-ORDER --><script src="/wa-order.js?v=36"></script>
 
 
 
@@ -1170,7 +1170,7 @@ fix();document.addEventListener("DOMContentLoaded",fix);addEventListener("load",
       cardEl.dataset.qty = qty;
       var P = PLANS[cardEl.dataset.card], tt = totalFor(base, qty);
       var per = $('[data-per]', cardEl); if(per) per.textContent = qty + (qty > 1 ? ' devices' : ' device') + ' \u00b7 \u2248 $' + (tt / P.months).toFixed(2) + '/mo';
-      var buy = $('[data-buy]', cardEl); if(buy) buy.href = '/checkout/?plan=' + P.name + '&n=' + qty;
+      var buy = $('[data-buy]', cardEl); if(buy){ /* wa-only 2026-12-17: no checkout, the order is taken on WhatsApp */ buy.href = 'https://wa.me/' + WA_PHONE + '?text=' + encodeURIComponent('Hi, I want the ' + P.name + ' plan' + (qty > 1 ? ' \u00b7 ' + qty + ' devices' : '') + ' ($' + tt.toFixed(2) + '), how can I pay?'); buy.target = '_blank'; buy.rel = 'noopener'; }
     };
     minus.addEventListener('click', function(){ if(qty > 1){ qty--; paint(); } });
     plus.addEventListener('click',  function(){ if(qty < MAXQ){ qty++; paint(); } });
