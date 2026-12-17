@@ -4,7 +4,7 @@
 (function () {
   "use strict";
   if (window.SPWA) return;
-  var CFG = {"num":"447412820613","cur":"$","lang":"en","rule":0.9,"plans":{"Monthly":["Monthly",14.99,"$"],"Basic":["Basic",39.99,"$"],"Standard":["Standard",69.99,"$"],"Premium":["Premium",99.99,"$"]},"alias":{"quarterly":"Basic","semiannual":"Standard","annual":"Premium","yearly":"Premium","year":"Premium","month":"Monthly","monthly":"Monthly","basic":"Basic","standard":"Standard","premium":"Premium"},"months":{"1":"Monthly","3":"Basic","6":"Standard","12":"Premium"}};
+  var CFG = {"num":"447412836986","cur":"$","lang":"en","rule":0.9,"plans":{"Monthly":["Monthly",14.99,"$"],"Basic":["Basic",39.99,"$"],"Standard":["Standard",69.99,"$"],"Premium":["Premium",99.99,"$"]},"alias":{"quarterly":"Basic","semiannual":"Standard","annual":"Premium","yearly":"Premium","year":"Premium","month":"Monthly","monthly":"Monthly","basic":"Basic","standard":"Standard","premium":"Premium"},"months":{"1":"Monthly","3":"Basic","6":"Standard","12":"Premium"}};
   var NUM = String(window.WA_ORDER_NUMBER || CFG.num);
   /* the browser's own window.open, kept before sp-wa-lang wraps it: the order message stays in the site's language (owner, 2026-12-17) */
   var NOPEN = window.open;
